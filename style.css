@@ -1,6 +1,4 @@
-/* ===========================
-   GOOGLE FONT & RESET
-=========================== */
+
 
 * {
     margin: 0;
@@ -57,9 +55,8 @@ section {
     border-radius: 10px;
 }
 
-/* ===========================
-   NAVBAR
-=========================== */
+
+   
 
 header {
     position: fixed;
@@ -115,9 +112,7 @@ header {
     cursor: pointer;
 }
 
-/* ===========================
-   HERO
-=========================== */
+
 
 .hero{
     min-height:100vh;
@@ -185,9 +180,7 @@ header {
     transform:translateY(-5px);
 }
 
-/* ===========================
-   ABOUT
-=========================== */
+
 
 #about {
     background: #ffffff;
@@ -202,9 +195,7 @@ header {
 }
 
 
-/* ===========================
-   SKILLS
-=========================== */
+
 
 #skills {
     background: #f7f9fc;
@@ -243,9 +234,7 @@ header {
     color: #232f3e;
 }
 
-/* ===========================
-   PROJECTS
-=========================== */
+
 
 #projects {
     background: white;
@@ -293,9 +282,7 @@ header {
     font-weight: 600;
 }
 
-/* ===========================
-   CLOUD JOURNEY
-=========================== */
+
 
 #journey {
     background: #f7f9fc;
@@ -323,9 +310,7 @@ header {
     transform: translateX(8px);
     box-shadow: 0 15px 30px rgba(0,0,0,.12);
 }
-/* ===========================
-   CERTIFICATIONS
-=========================== */
+
 
 #certifications {
     background: #ffffff;
@@ -355,9 +340,7 @@ header {
     box-shadow: 0 15px 35px rgba(0,0,0,.15);
 }
 
-/* ===========================
-   EDUCATION
-=========================== */
+
 
 #education {
     background: #f7f9fc;
@@ -393,9 +376,6 @@ header {
     font-weight: 600;
 }
 
-/* ===========================
-   CONTACT
-=========================== */
 
 #contact {
     background: #ffffff;
@@ -422,9 +402,7 @@ header {
     width: 25px;
 }
 
-/* ===========================
-   VISITOR COUNTER
-=========================== */
+
 
 .visitor-counter {
     background: linear-gradient(135deg, #232f3e, #0073bb);
@@ -443,9 +421,7 @@ header {
     color: #ff9900;
 }
 
-/* ===========================
-   FOOTER
-=========================== */
+
 
 footer {
     background: #1c2733;
@@ -458,9 +434,7 @@ footer p {
     font-size: .95rem;
 }
 
-/* ===========================
-   SCROLLBAR
-=========================== */
+
 
 ::-webkit-scrollbar {
     width: 10px;
@@ -479,9 +453,7 @@ footer p {
     background: #d97f00;
 }
 
-/* ===========================
-   ANIMATIONS
-=========================== */
+
 
 .hero-text,
 .hero-image,
@@ -507,9 +479,7 @@ footer p {
 
 }
 
-/* ===========================
-   RESPONSIVE DESIGN
-=========================== */
+
 
 @media(max-width:991px){
 
@@ -624,7 +594,7 @@ footer p {
     }
 
 }
-/* Active Navigation Link */
+
 
 .nav-links a.active{
     color:#ff9900;
